@@ -1,0 +1,556 @@
+2026-06-03 10:59:38.682 | INFO     | __main__:run:33 - ==================================================
+2026-06-03 10:59:38.685 | INFO     | __main__:run:34 - Запуск парсера подписчиков
+2026-06-03 10:59:39.034 | DEBUG    | sheets:read_links_sheet:106 - Пропущенные источники: LinkedIn, Threads
+2026-06-03 10:59:39.036 | INFO     | sheets:read_links_sheet:109 - «ВсеИсточники»: 24 проектов, всего 214 ссылок
+2026-06-03 10:59:39.037 | INFO     | __main__:_run_full:118 - Проектов: 24, ссылок: 214
+2026-06-03 10:59:39.041 | INFO     | __main__:_run_full:134 - Платформ: 14
+2026-06-03 10:59:39.043 | INFO     | __main__:_run_full:136 -   dzen.ru: 18 ссылок
+2026-06-03 10:59:39.043 | INFO     | __main__:_run_full:136 -   facebook.com: 22 ссылок
+2026-06-03 10:59:39.044 | INFO     | __main__:_run_full:136 -   instagram.com: 24 ссылок
+2026-06-03 10:59:39.044 | INFO     | __main__:_run_full:136 -   likee.video: 21 ссылок
+2026-06-03 10:59:39.045 | INFO     | __main__:_run_full:136 -   ok.ru: 20 ссылок
+2026-06-03 10:59:39.045 | INFO     | __main__:_run_full:136 -   pinterest.com: 20 ссылок
+2026-06-03 10:59:39.045 | INFO     | __main__:_run_full:136 -   rutube.ru: 19 ссылок
+2026-06-03 10:59:39.045 | INFO     | __main__:_run_full:136 -   snapchat.com: 1 ссылок
+2026-06-03 10:59:39.046 | INFO     | __main__:_run_full:136 -   t.me: 4 ссылок
+2026-06-03 10:59:39.046 | INFO     | __main__:_run_full:136 -   tiktok.com: 21 ссылок
+2026-06-03 10:59:39.046 | INFO     | __main__:_run_full:136 -   vk.com: 17 ссылок
+2026-06-03 10:59:39.046 | INFO     | __main__:_run_full:136 -   vk.ru: 3 ссылок
+2026-06-03 10:59:39.046 | INFO     | __main__:_run_full:136 -   x.com: 2 ссылок
+2026-06-03 10:59:39.047 | INFO     | __main__:_run_full:136 -   youtube.com: 22 ссылок
+2026-06-03 10:59:39.047 | INFO     | __main__:_run_full:137 - 
+2026-06-03 10:59:57.153 | INFO     | parser:batch_fetch_all:270 - [ВсеСвои] youtube.com: 10,100 подписчиков
+2026-06-03 10:59:57.359 | INFO     | parser:batch_fetch_all:270 - [ИПХ] youtube.com: 56,400 подписчиков
+2026-06-03 10:59:57.575 | INFO     | parser:batch_fetch_all:270 - [Номос] youtube.com: 68,800 подписчиков
+2026-06-03 10:59:57.869 | INFO     | parser:batch_fetch_all:270 - [ДокторВолос] youtube.com: 3,720 подписчиков
+2026-06-03 10:59:58.170 | INFO     | parser:batch_fetch_all:270 - [Кристина] youtube.com: 41,400 подписчиков
+2026-06-03 10:59:58.412 | INFO     | parser:batch_fetch_all:270 - [ДенисСамара] youtube.com: 53,000 подписчиков
+2026-06-03 10:59:58.656 | INFO     | parser:batch_fetch_all:270 - [ЛондонРУ] youtube.com: 36 подписчиков
+2026-06-03 10:59:58.911 | INFO     | parser:batch_fetch_all:270 - [ЛондонАНГЛ] youtube.com: 67 подписчиков
+2026-06-03 10:59:59.323 | INFO     | parser:batch_fetch_all:270 - [Эвелина] youtube.com: 2,300 подписчиков
+2026-06-03 10:59:59.607 | INFO     | parser:batch_fetch_all:270 - [Ангелина] youtube.com: 310 подписчиков
+2026-06-03 10:59:59.877 | DEBUG    | native:youtube_subscribers:123 - [Медтайм] YouTube search for: @medtime.clinic
+2026-06-03 11:00:00.289 | INFO     | parser:batch_fetch_all:270 - [Медтайм] youtube.com: 28 подписчиков
+2026-06-03 11:00:00.611 | INFO     | parser:batch_fetch_all:270 - [Restik] youtube.com: 120 подписчиков
+2026-06-03 11:00:00.892 | INFO     | parser:batch_fetch_all:270 - [Импровизация] youtube.com: 69 подписчиков
+2026-06-03 11:00:01.185 | INFO     | parser:batch_fetch_all:270 - [Роксана] youtube.com: 595 подписчиков
+2026-06-03 11:00:01.448 | INFO     | parser:batch_fetch_all:270 - [ГинекологСюсан] youtube.com: 248 подписчиков
+2026-06-03 11:00:01.742 | INFO     | parser:batch_fetch_all:270 - [ВилстримРу] youtube.com: 10 подписчиков
+2026-06-03 11:00:02.083 | INFO     | parser:batch_fetch_all:270 - [ВилстримАзер] youtube.com: 1 подписчиков
+2026-06-03 11:00:02.349 | INFO     | parser:batch_fetch_all:270 - [АйфоныАйфоника] youtube.com: 198 подписчиков
+2026-06-03 11:00:02.630 | INFO     | parser:batch_fetch_all:270 - [ВсеСвоиПитер] youtube.com: 28 подписчиков
+2026-06-03 11:00:02.893 | INFO     | parser:batch_fetch_all:270 - [ВсеСвоиКраснодар] youtube.com: 18 подписчиков
+2026-06-03 11:00:03.165 | INFO     | parser:batch_fetch_all:270 - [AI Factroy] youtube.com: 385 подписчиков
+2026-06-03 11:00:03.417 | INFO     | parser:batch_fetch_all:270 - [SALANO] youtube.com: 2,300 подписчиков
+2026-06-03 11:00:03.421 | INFO     | native:facebook_followers:397 - [ВсеСвои] Загружено 10 FB-кук
+2026-06-03 11:00:11.400 | INFO     | native:facebook_followers:445 - [ВсеСвои] Facebook: приватный профиль / вход не выполнен
+2026-06-03 11:00:11.446 | INFO     | native:facebook_followers:397 - [ИПХ] Загружено 10 FB-кук
+2026-06-03 11:00:22.792 | INFO     | native:facebook_followers:478 - [ИПХ] Facebook: 1300 подписчиков (через innerText)
+2026-06-03 11:00:22.864 | INFO     | native:facebook_followers:397 - [Номос] Загружено 10 FB-кук
+2026-06-03 11:00:31.800 | INFO     | native:facebook_followers:478 - [Номос] Facebook: 5 подписчиков (через innerText)
+2026-06-03 11:00:31.850 | INFO     | native:facebook_followers:397 - [ДокторВолос] Загружено 10 FB-кук
+2026-06-03 11:00:34.282 | WARNING  | native:facebook_followers:486 - [ДокторВолос] Playwright error: Page.goto: net::ERR_NETWORK_CHANGED at https://www.facebook.com/profile.php?id=61580738317605
+Call log:
+  - navigating to "https://www.facebook.com/pr
+2026-06-03 11:00:34.283 | INFO     | native:facebook_followers:397 - [ДенисСамара] Загружено 10 FB-кук
+2026-06-03 11:00:44.397 | INFO     | native:facebook_followers:478 - [ДенисСамара] Facebook: 3 подписчиков (через innerText)
+2026-06-03 11:00:44.435 | INFO     | native:facebook_followers:397 - [ЛондонРУ] Загружено 10 FB-кук
+2026-06-03 11:00:51.598 | INFO     | native:facebook_followers:481 - [ЛондонРУ] Facebook: не удалось определить подписчиков
+2026-06-03 11:00:51.639 | INFO     | native:facebook_followers:397 - [ЛондонАНГЛ] Загружено 10 FB-кук
+2026-06-03 11:00:58.932 | INFO     | native:facebook_followers:481 - [ЛондонАНГЛ] Facebook: не удалось определить подписчиков
+2026-06-03 11:00:58.974 | INFO     | native:facebook_followers:397 - [Ангелина] Загружено 10 FB-кук
+2026-06-03 11:01:08.245 | INFO     | native:facebook_followers:481 - [Ангелина] Facebook: не удалось определить подписчиков
+2026-06-03 11:01:08.295 | INFO     | native:facebook_followers:397 - [Медтайм] Загружено 10 FB-кук
+2026-06-03 11:01:14.925 | INFO     | native:facebook_followers:445 - [Медтайм] Facebook: приватный профиль / вход не выполнен
+2026-06-03 11:01:14.966 | INFO     | native:facebook_followers:397 - [Импровизация] Загружено 10 FB-кук
+2026-06-03 11:01:23.193 | INFO     | native:facebook_followers:478 - [Импровизация] Facebook: 24 подписчиков (через innerText)
+2026-06-03 11:01:23.244 | INFO     | native:facebook_followers:397 - [Роксана] Загружено 10 FB-кук
+2026-06-03 11:01:33.559 | INFO     | native:facebook_followers:478 - [Роксана] Facebook: 3 подписчиков (через innerText)
+2026-06-03 11:01:33.609 | INFO     | native:facebook_followers:397 - [ГинекологСюсан] Загружено 10 FB-кук
+2026-06-03 11:01:42.833 | INFO     | native:facebook_followers:478 - [ГинекологСюсан] Facebook: 3500 подписчиков (через innerText)
+2026-06-03 11:01:42.880 | INFO     | native:facebook_followers:397 - [ВилстримРу] Загружено 10 FB-кук
+2026-06-03 11:01:51.778 | INFO     | native:facebook_followers:478 - [ВилстримРу] Facebook: 2 подписчиков (через innerText)
+2026-06-03 11:01:51.830 | INFO     | native:facebook_followers:397 - [ВилстримАзер] Загружено 10 FB-кук
+2026-06-03 11:02:03.183 | INFO     | native:facebook_followers:478 - [ВилстримАзер] Facebook: 0 подписчиков (через innerText)
+2026-06-03 11:02:03.237 | INFO     | native:facebook_followers:397 - [АйфоныАйфоника] Загружено 10 FB-кук
+2026-06-03 11:02:12.519 | INFO     | native:facebook_followers:481 - [АйфоныАйфоника] Facebook: не удалось определить подписчиков
+2026-06-03 11:02:12.574 | INFO     | native:facebook_followers:397 - [ВсеСвоиПитер] Загружено 10 FB-кук
+2026-06-03 11:02:19.298 | INFO     | native:facebook_followers:445 - [ВсеСвоиПитер] Facebook: приватный профиль / вход не выполнен
+2026-06-03 11:02:19.340 | INFO     | native:facebook_followers:397 - [ВсеСвоиКраснодар] Загружено 10 FB-кук
+2026-06-03 11:02:25.872 | INFO     | native:facebook_followers:445 - [ВсеСвоиКраснодар] Facebook: приватный профиль / вход не выполнен
+2026-06-03 11:05:58.368 | INFO     | parser:batch_fetch_all:270 - [ВсеСвои] vk.com: 1 подписчиков
+2026-06-03 11:05:58.495 | INFO     | parser:batch_fetch_all:270 - [ИПХ] vk.com: 10,780 подписчиков
+2026-06-03 11:05:58.626 | INFO     | parser:batch_fetch_all:270 - [Номос] vk.com: 22,019 подписчиков
+2026-06-03 11:05:58.802 | INFO     | parser:batch_fetch_all:270 - [Кристина] vk.com: 16,291 подписчиков
+2026-06-03 11:05:58.970 | INFO     | parser:batch_fetch_all:270 - [ДенисСамара] vk.com: 3,833 подписчиков
+2026-06-03 11:05:59.107 | INFO     | parser:batch_fetch_all:270 - [ЛондонРУ] vk.com: 3 подписчиков
+2026-06-03 11:05:59.392 | WARNING  | parser:batch_fetch_all:272 - [Ангелина] native vk.com: не удалось
+2026-06-03 11:05:59.602 | INFO     | parser:batch_fetch_all:270 - [Медтайм] vk.com: 572 подписчиков
+2026-06-03 11:05:59.724 | INFO     | parser:batch_fetch_all:270 - [Restik] vk.com: 2 подписчиков
+2026-06-03 11:05:59.876 | INFO     | parser:batch_fetch_all:270 - [Импровизация] vk.com: 8,489 подписчиков
+2026-06-03 11:06:00.031 | INFO     | parser:batch_fetch_all:270 - [Роксана] vk.com: 2 подписчиков
+2026-06-03 11:06:00.153 | INFO     | parser:batch_fetch_all:270 - [ГинекологСюсан] vk.com: 6 подписчиков
+2026-06-03 11:06:00.272 | INFO     | parser:batch_fetch_all:270 - [ВилстримРу] vk.com: 2 подписчиков
+2026-06-03 11:06:00.505 | WARNING  | parser:batch_fetch_all:272 - [ВилстримАзер] native vk.com: не удалось
+2026-06-03 11:06:00.788 | WARNING  | parser:batch_fetch_all:272 - [АйфоныАйфоника] native vk.com: не удалось
+2026-06-03 11:06:00.946 | INFO     | parser:batch_fetch_all:270 - [ВсеСвоиПитер] vk.com: 2 подписчиков
+2026-06-03 11:06:01.104 | INFO     | parser:batch_fetch_all:270 - [ВсеСвоиКраснодар] vk.com: 2 подписчиков
+2026-06-03 11:06:01.106 | INFO     | parser:batch_fetch_all:253 - Нет парсера: t.me
+2026-06-03 11:06:01.106 | INFO     | parser:batch_fetch_all:253 - Нет парсера: t.me
+2026-06-03 11:06:01.106 | INFO     | parser:batch_fetch_all:253 - Нет парсера: t.me
+2026-06-03 11:06:01.106 | INFO     | parser:batch_fetch_all:253 - Нет парсера: t.me
+2026-06-03 11:06:01.351 | INFO     | parser:batch_fetch_all:270 - [ВсеСвои] rutube.ru: 0 подписчиков
+2026-06-03 11:06:01.669 | INFO     | parser:batch_fetch_all:270 - [ИПХ] rutube.ru: 1 подписчиков
+2026-06-03 11:06:01.985 | INFO     | parser:batch_fetch_all:270 - [Номос] rutube.ru: 1 подписчиков
+2026-06-03 11:06:02.226 | INFO     | parser:batch_fetch_all:270 - [ДокторВолос] rutube.ru: 3 подписчиков
+2026-06-03 11:06:02.417 | INFO     | parser:batch_fetch_all:270 - [ДенисСамара] rutube.ru: 3 подписчиков
+2026-06-03 11:06:02.723 | INFO     | parser:batch_fetch_all:270 - [ЛондонРУ] rutube.ru: 0 подписчиков
+2026-06-03 11:06:02.947 | INFO     | parser:batch_fetch_all:270 - [Эвелина] rutube.ru: 48 подписчиков
+2026-06-03 11:06:03.189 | INFO     | parser:batch_fetch_all:270 - [Ангелина] rutube.ru: 0 подписчиков
+2026-06-03 11:06:03.389 | INFO     | parser:batch_fetch_all:270 - [Медтайм] rutube.ru: 2 подписчиков
+2026-06-03 11:06:03.391 | WARNING  | native:rutube_subscribers:189 - [Restik] Не удалось извлечь ID из Rutube: https://studio.rutube.ru/videos?show_moderation=1&ordering=calculated_date_asc&period=7_days&tab=main#shorts
+2026-06-03 11:06:03.392 | WARNING  | parser:batch_fetch_all:272 - [Restik] native rutube.ru: не удалось
+2026-06-03 11:06:03.568 | INFO     | parser:batch_fetch_all:270 - [Импровизация] rutube.ru: 0 подписчиков
+2026-06-03 11:06:03.826 | INFO     | parser:batch_fetch_all:270 - [Роксана] rutube.ru: 0 подписчиков
+2026-06-03 11:06:04.101 | INFO     | parser:batch_fetch_all:270 - [ГинекологСюсан] rutube.ru: 0 подписчиков
+2026-06-03 11:06:04.400 | INFO     | parser:batch_fetch_all:270 - [ВилстримРу] rutube.ru: 0 подписчиков
+2026-06-03 11:06:04.572 | INFO     | parser:batch_fetch_all:270 - [ВилстримАзер] rutube.ru: 0 подписчиков
+2026-06-03 11:06:04.772 | INFO     | parser:batch_fetch_all:270 - [АйфоныАйфоника] rutube.ru: 0 подписчиков
+2026-06-03 11:06:05.048 | INFO     | parser:batch_fetch_all:270 - [ВсеСвоиПитер] rutube.ru: 0 подписчиков
+2026-06-03 11:06:05.234 | INFO     | parser:batch_fetch_all:270 - [ВсеСвоиКраснодар] rutube.ru: 0 подписчиков
+2026-06-03 11:06:05.428 | INFO     | parser:batch_fetch_all:270 - [SALANO] rutube.ru: 48 подписчиков
+2026-06-03 11:06:15.981 | WARNING  | parser:batch_fetch_all:272 - [ВсеСвои] native ok.ru: не удалось
+2026-06-03 11:06:31.574 | WARNING  | parser:batch_fetch_all:272 - [ИПХ] native ok.ru: не удалось
+2026-06-03 11:06:41.259 | WARNING  | parser:batch_fetch_all:272 - [Номос] native ok.ru: не удалось
+2026-06-03 11:06:50.538 | WARNING  | parser:batch_fetch_all:272 - [ДокторВолос] native ok.ru: не удалось
+2026-06-03 11:06:59.036 | WARNING  | parser:batch_fetch_all:272 - [Кристина] native ok.ru: не удалось
+2026-06-03 11:07:01.251 | WARNING  | native:ok_subscribers:331 - [ДенисСамара] OK Playwright error: Page.goto: net::ERR_NETWORK_CHANGED at https://ok.ru/inmedos
+Call log:
+  - navigating to "https://ok.ru/inmedos", waiting until "domcontentloaded"
+
+2026-06-03 11:07:01.251 | WARNING  | parser:batch_fetch_all:272 - [ДенисСамара] native ok.ru: не удалось
+2026-06-03 11:07:13.128 | WARNING  | parser:batch_fetch_all:272 - [ЛондонРУ] native ok.ru: не удалось
+2026-06-03 11:07:24.019 | WARNING  | parser:batch_fetch_all:272 - [Эвелина] native ok.ru: не удалось
+2026-06-03 11:07:39.351 | WARNING  | parser:batch_fetch_all:272 - [Ангелина] native ok.ru: не удалось
+2026-06-03 11:07:48.039 | WARNING  | parser:batch_fetch_all:272 - [Медтайм] native ok.ru: не удалось
+2026-06-03 11:07:59.030 | WARNING  | parser:batch_fetch_all:272 - [Restik] native ok.ru: не удалось
+2026-06-03 11:08:06.765 | WARNING  | parser:batch_fetch_all:272 - [Импровизация] native ok.ru: не удалось
+2026-06-03 11:08:17.346 | WARNING  | parser:batch_fetch_all:272 - [Роксана] native ok.ru: не удалось
+2026-06-03 11:08:27.652 | WARNING  | parser:batch_fetch_all:272 - [ГинекологСюсан] native ok.ru: не удалось
+2026-06-03 11:08:36.296 | WARNING  | parser:batch_fetch_all:272 - [ВилстримРу] native ok.ru: не удалось
+2026-06-03 11:08:45.623 | WARNING  | parser:batch_fetch_all:272 - [ВилстримАзер] native ok.ru: не удалось
+2026-06-03 11:08:55.064 | WARNING  | parser:batch_fetch_all:272 - [АйфоныАйфоника] native ok.ru: не удалось
+2026-06-03 11:09:05.936 | WARNING  | parser:batch_fetch_all:272 - [ВсеСвоиПитер] native ok.ru: не удалось
+2026-06-03 11:09:17.062 | WARNING  | parser:batch_fetch_all:272 - [ВсеСвоиКраснодар] native ok.ru: не удалось
+2026-06-03 11:09:28.472 | WARNING  | parser:batch_fetch_all:272 - [SALANO] native ok.ru: не удалось
+2026-06-03 11:09:39.615 | INFO     | parser:batch_fetch_all:270 - [ВсеСвои] dzen.ru: 0 подписчиков
+2026-06-03 11:09:48.806 | INFO     | parser:batch_fetch_all:270 - [ИПХ] dzen.ru: 0 подписчиков
+2026-06-03 11:09:59.342 | INFO     | parser:batch_fetch_all:270 - [Номос] dzen.ru: 0 подписчиков
+2026-06-03 11:10:15.137 | INFO     | parser:batch_fetch_all:270 - [ДокторВолос] dzen.ru: 1 подписчиков
+2026-06-03 11:10:27.365 | INFO     | parser:batch_fetch_all:270 - [Кристина] dzen.ru: 0 подписчиков
+2026-06-03 11:10:38.280 | WARNING  | native:dzen_subscribers:272 - [ДенисСамара] Дзен Playwright error: Page.wait_for_timeout: Target page, context or browser has been closed
+2026-06-03 11:10:38.281 | WARNING  | parser:batch_fetch_all:272 - [ДенисСамара] native dzen.ru: не удалось
+2026-06-03 11:10:48.128 | WARNING  | parser:batch_fetch_all:272 - [Эвелина] native dzen.ru: не удалось
+2026-06-03 11:11:00.309 | INFO     | parser:batch_fetch_all:270 - [Ангелина] dzen.ru: 0 подписчиков
+2026-06-03 11:11:10.285 | INFO     | parser:batch_fetch_all:270 - [Медтайм] dzen.ru: 0 подписчиков
+2026-06-03 11:11:23.800 | INFO     | parser:batch_fetch_all:270 - [Restik] dzen.ru: 1 подписчиков
+2026-06-03 11:11:34.789 | INFO     | parser:batch_fetch_all:270 - [Импровизация] dzen.ru: 0 подписчиков
+2026-06-03 11:11:36.572 | WARNING  | native:dzen_subscribers:272 - [Роксана] Дзен Playwright error: Page.goto: Target page, context or browser has been closed
+Call log:
+  - navigating to "https://dzen.ru/id/69ea50eaa2590f235c45e7a0", waiting until "d
+2026-06-03 11:11:36.573 | WARNING  | parser:batch_fetch_all:272 - [Роксана] native dzen.ru: не удалось
+2026-06-03 11:11:53.330 | INFO     | parser:batch_fetch_all:270 - [ГинекологСюсан] dzen.ru: 0 подписчиков
+2026-06-03 11:12:07.152 | INFO     | parser:batch_fetch_all:270 - [ВилстримРу] dzen.ru: 7,181 подписчиков
+2026-06-03 11:12:18.433 | INFO     | parser:batch_fetch_all:270 - [АйфоныАйфоника] dzen.ru: 0 подписчиков
+2026-06-03 11:12:26.576 | INFO     | parser:batch_fetch_all:270 - [ВсеСвоиПитер] dzen.ru: 0 подписчиков
+2026-06-03 11:12:36.438 | INFO     | parser:batch_fetch_all:270 - [ВсеСвоиКраснодар] dzen.ru: 0 подписчиков
+2026-06-03 11:12:36.438 | WARNING  | parser:batch_fetch_all:272 - [SALANO] native dzen.ru: не удалось
+2026-06-03 11:12:36.439 | INFO     | parser:batch_fetch_all:253 - Нет парсера: likee.video
+2026-06-03 11:12:36.439 | INFO     | parser:batch_fetch_all:253 - Нет парсера: likee.video
+2026-06-03 11:12:36.439 | INFO     | parser:batch_fetch_all:253 - Нет парсера: likee.video
+2026-06-03 11:12:36.440 | INFO     | parser:batch_fetch_all:253 - Нет парсера: likee.video
+2026-06-03 11:12:36.440 | INFO     | parser:batch_fetch_all:253 - Нет парсера: likee.video
+2026-06-03 11:12:36.441 | INFO     | parser:batch_fetch_all:253 - Нет парсера: likee.video
+2026-06-03 11:12:36.441 | INFO     | parser:batch_fetch_all:253 - Нет парсера: likee.video
+2026-06-03 11:12:36.441 | INFO     | parser:batch_fetch_all:253 - Нет парсера: likee.video
+2026-06-03 11:12:36.441 | INFO     | parser:batch_fetch_all:253 - Нет парсера: likee.video
+2026-06-03 11:12:36.441 | INFO     | parser:batch_fetch_all:253 - Нет парсера: likee.video
+2026-06-03 11:12:36.441 | INFO     | parser:batch_fetch_all:253 - Нет парсера: likee.video
+2026-06-03 11:12:36.441 | INFO     | parser:batch_fetch_all:253 - Нет парсера: likee.video
+2026-06-03 11:12:36.441 | INFO     | parser:batch_fetch_all:253 - Нет парсера: likee.video
+2026-06-03 11:12:36.441 | INFO     | parser:batch_fetch_all:253 - Нет парсера: likee.video
+2026-06-03 11:12:36.441 | INFO     | parser:batch_fetch_all:253 - Нет парсера: likee.video
+2026-06-03 11:12:36.442 | INFO     | parser:batch_fetch_all:253 - Нет парсера: likee.video
+2026-06-03 11:12:36.442 | INFO     | parser:batch_fetch_all:253 - Нет парсера: likee.video
+2026-06-03 11:12:36.442 | INFO     | parser:batch_fetch_all:253 - Нет парсера: likee.video
+2026-06-03 11:12:36.442 | INFO     | parser:batch_fetch_all:253 - Нет парсера: likee.video
+2026-06-03 11:12:36.442 | INFO     | parser:batch_fetch_all:253 - Нет парсера: likee.video
+2026-06-03 11:12:36.442 | INFO     | parser:batch_fetch_all:253 - Нет парсера: likee.video
+2026-06-03 11:12:42.854 | INFO     | parser:batch_fetch_all:270 - [ВсеСвои] pinterest.com: 16 подписчиков
+2026-06-03 11:12:49.596 | INFO     | parser:batch_fetch_all:270 - [ИПХ] pinterest.com: 152 подписчиков
+2026-06-03 11:12:56.391 | INFO     | parser:batch_fetch_all:270 - [Номос] pinterest.com: 880 подписчиков
+2026-06-03 11:13:03.787 | INFO     | parser:batch_fetch_all:270 - [ДокторВолос] pinterest.com: 0 подписчиков
+2026-06-03 11:13:10.114 | INFO     | parser:batch_fetch_all:270 - [Кристина] pinterest.com: 0 подписчиков
+2026-06-03 11:13:17.341 | INFO     | parser:batch_fetch_all:270 - [Эвелина] pinterest.com: 1 подписчиков
+2026-06-03 11:13:24.592 | INFO     | parser:batch_fetch_all:270 - [Ангелина] pinterest.com: 0 подписчиков
+2026-06-03 11:13:33.232 | INFO     | parser:batch_fetch_all:270 - [Медтайм] pinterest.com: 2 подписчиков
+2026-06-03 11:13:41.572 | INFO     | parser:batch_fetch_all:270 - [Restik] pinterest.com: 3 подписчиков
+2026-06-03 11:13:48.278 | INFO     | parser:batch_fetch_all:270 - [Импровизация] pinterest.com: 0 подписчиков
+2026-06-03 11:13:58.396 | INFO     | parser:batch_fetch_all:270 - [Роксана] pinterest.com: 0 подписчиков
+2026-06-03 11:14:05.035 | INFO     | parser:batch_fetch_all:270 - [ГинекологСюсан] pinterest.com: 2 подписчиков
+2026-06-03 11:14:16.592 | INFO     | parser:batch_fetch_all:270 - [ВилстримРу] pinterest.com: 0 подписчиков
+2026-06-03 11:14:23.085 | INFO     | parser:batch_fetch_all:270 - [ВилстримАзер] pinterest.com: 0 подписчиков
+2026-06-03 11:14:23.085 | INFO     | parser:batch_fetch_all:270 - [ХадашПаллиативная] pinterest.com: 0 подписчиков
+2026-06-03 11:14:29.337 | INFO     | parser:batch_fetch_all:270 - [АйфоныАйфоника] pinterest.com: 0 подписчиков
+2026-06-03 11:14:29.337 | INFO     | parser:batch_fetch_all:270 - [ПолитикВасилийРыбаков] pinterest.com: 0 подписчиков
+2026-06-03 11:14:35.401 | INFO     | parser:batch_fetch_all:270 - [ВсеСвоиПитер] pinterest.com: 0 подписчиков
+2026-06-03 11:14:42.166 | INFO     | parser:batch_fetch_all:270 - [ВсеСвоиКраснодар] pinterest.com: 0 подписчиков
+2026-06-03 11:14:42.168 | INFO     | parser:batch_fetch_all:270 - [SALANO] pinterest.com: 1 подписчиков
+2026-06-03 11:14:42.365 | INFO     | parser:batch_fetch_all:270 - [ДокторВолос] vk.ru: 4 подписчиков
+2026-06-03 11:14:42.677 | WARNING  | parser:batch_fetch_all:272 - [Эвелина] native vk.ru: не удалось
+2026-06-03 11:14:42.828 | INFO     | parser:batch_fetch_all:270 - [SALANO] vk.ru: 3,449 подписчиков
+2026-06-03 11:14:42.829 | INFO     | parser:batch_fetch_all:253 - Нет парсера: x.com
+2026-06-03 11:14:42.829 | INFO     | parser:batch_fetch_all:253 - Нет парсера: x.com
+2026-06-03 11:14:42.830 | INFO     | parser:batch_fetch_all:253 - Нет парсера: snapchat.com
+2026-06-03 11:14:42.831 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: ВсеСвои → Instagram: https://www.instagram.com/svoi_stom/
+2026-06-03 11:14:58.488 | DEBUG    | parser:_fetch_via_apify:199 - [ВсеСвои] apify/instagram-profile-scraper keys=['url', 'username', 'error', 'errorDescription']
+2026-06-03 11:14:58.489 | WARNING  | parser:_fetch_via_apify:200 - [ВсеСвои] Нет поля followersCount в ответе apify/instagram-profile-scraper
+2026-06-03 11:14:58.489 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:14:58.490 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: ВсеСвои → Facebook: https://www.facebook.com/profile.php?id=61578452001831
+2026-06-03 11:14:58.490 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:14:58.490 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: ВсеСвои → OK: https://ok.ru/group/70000042430007
+2026-06-03 11:15:09.041 | WARNING  | parser:fetch_followers:150 - [ВсеСвои] native ok.ru: не удалось получить подписчиков
+2026-06-03 11:15:09.044 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:15:09.045 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: ИПХ → Instagram: https://www.instagram.com/institut_plastiki_moscow/
+2026-06-03 11:15:21.875 | DEBUG    | parser:_fetch_via_apify:199 - [ИПХ] apify/instagram-profile-scraper keys=['url', 'username', 'error', 'errorDescription']
+2026-06-03 11:15:21.875 | WARNING  | parser:_fetch_via_apify:200 - [ИПХ] Нет поля followersCount в ответе apify/instagram-profile-scraper
+2026-06-03 11:15:21.877 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:15:21.878 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: ИПХ → OK: https://ok.ru/group/70000042429751
+2026-06-03 11:15:29.882 | WARNING  | parser:fetch_followers:150 - [ИПХ] native ok.ru: не удалось получить подписчиков
+2026-06-03 11:15:29.884 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:15:29.885 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: Номос → OK: https://ok.ru/group/70000042429495
+2026-06-03 11:15:38.872 | WARNING  | parser:fetch_followers:150 - [Номос] native ok.ru: не удалось получить подписчиков
+2026-06-03 11:15:38.875 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:15:38.876 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: ДокторВолос → Instagram: https://www.instagram.com/volosologdoktor
+2026-06-03 11:16:06.161 | INFO     | __main__:run:33 - ==================================================
+2026-06-03 11:16:06.161 | INFO     | __main__:run:34 - Запуск парсера подписчиков [ТЕСТОВЫЙ РЕЖИМ]
+2026-06-03 11:16:06.486 | DEBUG    | sheets:read_links_sheet:106 - Пропущенные источники: LinkedIn, Threads
+2026-06-03 11:16:06.486 | INFO     | sheets:read_links_sheet:109 - «ВсеИсточники»: 24 проектов, всего 214 ссылок
+2026-06-03 11:16:06.487 | INFO     | __main__:_run_test:51 - 🧪 ТЕСТОВЫЙ РЕЖИМ: по 1 проверке на платформу
+
+2026-06-03 11:16:06.490 | INFO     | __main__:_run_test:60 - Платформ для теста: 14
+2026-06-03 11:16:06.491 | INFO     | __main__:_run_test:66 - [тест] ВсеСвои → Instagram (instagram.com)
+2026-06-03 11:16:15.167 | DEBUG    | parser:_fetch_via_apify:199 - [ДокторВолос] apify/instagram-profile-scraper keys=['url', 'username', 'error', 'errorDescription']
+2026-06-03 11:16:15.167 | WARNING  | parser:_fetch_via_apify:200 - [ДокторВолос] Нет поля followersCount в ответе apify/instagram-profile-scraper
+2026-06-03 11:16:15.169 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:16:15.170 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: ДокторВолос → Facebook: https://www.facebook.com/profile.php?id=61580738317605
+2026-06-03 11:16:15.170 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:16:15.170 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: ДокторВолос → OK: https://ok.ru/profile/910441389088
+2026-06-03 11:16:20.346 | DEBUG    | parser:_fetch_via_apify:199 - [ВсеСвои] apify/instagram-profile-scraper keys=['url', 'username', 'error', 'errorDescription']
+2026-06-03 11:16:20.346 | WARNING  | parser:_fetch_via_apify:200 - [ВсеСвои] Нет поля followersCount в ответе apify/instagram-profile-scraper
+2026-06-03 11:16:20.346 | WARNING  | __main__:_run_test:92 -   ❌ Instagram: не удалось
+2026-06-03 11:16:20.347 | INFO     | __main__:_run_test:66 - [тест] ВсеСвои → YouTube (youtube.com)
+2026-06-03 11:16:20.740 | INFO     | parser:fetch_followers:146 - [ВсеСвои] youtube.com: 10,100 подписчиков
+2026-06-03 11:16:20.745 | SUCCESS  | __main__:_run_test:73 -   ✅ YouTube: 10100 подписчиков
+2026-06-03 11:16:20.747 | INFO     | __main__:_run_test:66 - [тест] ВсеСвои → Facebook (facebook.com)
+2026-06-03 11:16:20.747 | WARNING  | __main__:_run_test:92 -   ❌ Facebook: не удалось
+2026-06-03 11:16:20.748 | INFO     | __main__:_run_test:66 - [тест] ВсеСвои → TikTok (tiktok.com)
+2026-06-03 11:16:23.605 | WARNING  | parser:fetch_followers:150 - [ДокторВолос] native ok.ru: не удалось получить подписчиков
+2026-06-03 11:16:23.605 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:16:23.606 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: Кристина → OK: https://ok.ru/profile/910276057627
+2026-06-03 11:16:32.665 | INFO     | parser:fetch_followers:146 - [Кристина] ok.ru: 15 подписчиков
+2026-06-03 11:16:32.666 | SUCCESS  | __main__:_run_full:165 -     ✅ Ретрай успешен: 15
+2026-06-03 11:16:32.666 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: ДенисСамара → OK: https://ok.ru/inmedos
+2026-06-03 11:16:41.773 | WARNING  | parser:fetch_followers:150 - [ДенисСамара] native ok.ru: не удалось получить подписчиков
+2026-06-03 11:16:41.774 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:16:41.776 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: ДенисСамара → Дзен: https://dzen.ru/inmedos
+2026-06-03 11:16:41.776 | WARNING  | parser:fetch_followers:150 - [ДенисСамара] native dzen.ru: не удалось получить подписчиков
+2026-06-03 11:16:41.776 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:16:41.776 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: ЛондонРУ → Facebook: https://www.facebook.com/profile.php?id=61588193194890
+2026-06-03 11:16:41.777 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:16:41.778 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: ЛондонРУ → OK: https://ok.ru/profile/910408612153
+2026-06-03 11:16:52.255 | WARNING  | parser:fetch_followers:150 - [ЛондонРУ] native ok.ru: не удалось получить подписчиков
+2026-06-03 11:16:52.256 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:16:52.257 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: ЛондонАНГЛ → Facebook: https://www.facebook.com/profile.php?id=61588266811338
+2026-06-03 11:16:52.259 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:16:52.259 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: ЛондонАНГЛ → Facebook: https://www.facebook.com/profile.php?id=61588266811338
+2026-06-03 11:16:52.259 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:16:52.262 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: Эвелина → VK: https://vk.ru/headlife.beauty
+2026-06-03 11:16:52.534 | WARNING  | parser:fetch_followers:150 - [Эвелина] native vk.ru: не удалось получить подписчиков
+2026-06-03 11:16:52.535 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:16:52.536 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: Эвелина → OK: https://ok.ru/group/70000048576561
+2026-06-03 11:17:00.462 | WARNING  | parser:fetch_followers:150 - [Эвелина] native ok.ru: не удалось получить подписчиков
+2026-06-03 11:17:00.466 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:17:00.468 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: Эвелина → Дзен: https://dzen.ru/headlife_beauty
+2026-06-03 11:17:00.470 | WARNING  | parser:fetch_followers:150 - [Эвелина] native dzen.ru: не удалось получить подписчиков
+2026-06-03 11:17:00.471 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:17:00.471 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: Ангелина → Facebook: https://www.facebook.com/profile.php?id=61572151810875
+2026-06-03 11:17:00.471 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:17:00.473 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: Ангелина → VK: https://vk.com/club236623966
+2026-06-03 11:17:00.630 | INFO     | parser:fetch_followers:146 - [Ангелина] vk.com: 5 подписчиков
+2026-06-03 11:17:00.630 | SUCCESS  | __main__:_run_full:165 -     ✅ Ретрай успешен: 5
+2026-06-03 11:17:00.631 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: Ангелина → OK: https://ok.ru/group/70000049368722
+2026-06-03 11:17:03.198 | INFO     | parser:_fetch_via_apify:196 - [ВсеСвои] tiktok.com: 17,600 подписчиков
+2026-06-03 11:17:03.202 | SUCCESS  | __main__:_run_test:73 -   ✅ TikTok: 17600 подписчиков
+2026-06-03 11:17:03.204 | INFO     | __main__:_run_test:66 - [тест] ВсеСвои → VK (vk.com)
+2026-06-03 11:17:03.379 | INFO     | parser:fetch_followers:146 - [ВсеСвои] vk.com: 1 подписчиков
+2026-06-03 11:17:03.383 | SUCCESS  | __main__:_run_test:73 -   ✅ VK: 1 подписчиков
+2026-06-03 11:17:03.384 | INFO     | __main__:_run_test:66 - [тест] ВсеСвои → Telegram (t.me)
+2026-06-03 11:17:03.384 | INFO     | parser:fetch_followers:154 - [ВсеСвои] Нет парсера: t.me
+2026-06-03 11:17:03.384 | WARNING  | __main__:_run_test:92 -   ❌ Telegram: не удалось
+2026-06-03 11:17:03.384 | INFO     | __main__:_run_test:66 - [тест] ВсеСвои → Rutube (rutube.ru)
+2026-06-03 11:17:03.677 | INFO     | parser:fetch_followers:146 - [ВсеСвои] rutube.ru: 0 подписчиков
+2026-06-03 11:17:03.679 | SUCCESS  | __main__:_run_test:73 -   ✅ Rutube: 0 подписчиков
+2026-06-03 11:17:03.680 | INFO     | __main__:_run_test:66 - [тест] ВсеСвои → OK (ok.ru)
+2026-06-03 11:17:10.728 | WARNING  | parser:fetch_followers:150 - [Ангелина] native ok.ru: не удалось получить подписчиков
+2026-06-03 11:17:10.731 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:17:10.731 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: Медтайм → Facebook: https://www.facebook.com/profile.php?id=61573320011935
+2026-06-03 11:17:10.731 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:17:10.731 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: Медтайм → OK: https://ok.ru/group/70000048159007
+2026-06-03 11:17:14.631 | WARNING  | parser:fetch_followers:150 - [ВсеСвои] native ok.ru: не удалось получить подписчиков
+2026-06-03 11:17:14.632 | WARNING  | __main__:_run_test:92 -   ❌ OK: не удалось
+2026-06-03 11:17:14.632 | INFO     | __main__:_run_test:66 - [тест] ВсеСвои → Дзен (dzen.ru)
+2026-06-03 11:17:24.451 | WARNING  | parser:fetch_followers:150 - [Медтайм] native ok.ru: не удалось получить подписчиков
+2026-06-03 11:17:24.451 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:17:24.453 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: Restik → Rutube: https://studio.rutube.ru/videos?show_moderation=1&ordering=calculated_date_asc&period=7_days&tab=main#shorts
+2026-06-03 11:17:24.454 | WARNING  | native:rutube_subscribers:189 - [Restik] Не удалось извлечь ID из Rutube: https://studio.rutube.ru/videos?show_moderation=1&ordering=calculated_date_asc&period=7_days&tab=main#shorts
+2026-06-03 11:17:24.454 | WARNING  | parser:fetch_followers:150 - [Restik] native rutube.ru: не удалось получить подписчиков
+2026-06-03 11:17:24.454 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:17:24.454 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: Restik → OK: https://ok.ru/group/70000047185886
+2026-06-03 11:17:29.362 | INFO     | parser:fetch_followers:146 - [ВсеСвои] dzen.ru: 0 подписчиков
+2026-06-03 11:17:29.362 | SUCCESS  | __main__:_run_test:73 -   ✅ Дзен: 0 подписчиков
+2026-06-03 11:17:29.363 | INFO     | __main__:_run_test:66 - [тест] ВсеСвои → Likee (likee.video)
+2026-06-03 11:17:29.363 | INFO     | parser:fetch_followers:154 - [ВсеСвои] Нет парсера: likee.video
+2026-06-03 11:17:29.363 | WARNING  | __main__:_run_test:92 -   ❌ Likee: не удалось
+2026-06-03 11:17:29.363 | INFO     | __main__:_run_test:66 - [тест] ВсеСвои → Pinterest (pinterest.com)
+2026-06-03 11:17:36.364 | WARNING  | parser:fetch_followers:150 - [Restik] native ok.ru: не удалось получить подписчиков
+2026-06-03 11:17:36.366 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:17:36.368 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: Импровизация → OK: https://ok.ru/profile/910453753703
+2026-06-03 11:17:38.494 | INFO     | parser:fetch_followers:146 - [ВсеСвои] pinterest.com: 16 подписчиков
+2026-06-03 11:17:38.496 | SUCCESS  | __main__:_run_test:73 -   ✅ Pinterest: 16 подписчиков
+2026-06-03 11:17:38.498 | INFO     | __main__:_run_test:66 - [тест] ДокторВолос → VK (vk.ru)
+2026-06-03 11:17:38.663 | INFO     | parser:fetch_followers:146 - [ДокторВолос] vk.ru: 4 подписчиков
+2026-06-03 11:17:38.663 | SUCCESS  | __main__:_run_test:73 -   ✅ VK: 4 подписчиков
+2026-06-03 11:17:38.664 | INFO     | __main__:_run_test:66 - [тест] ЛондонАНГЛ → Twitter (x.com)
+2026-06-03 11:17:38.664 | INFO     | parser:fetch_followers:154 - [ЛондонАНГЛ] Нет парсера: x.com
+2026-06-03 11:17:38.664 | WARNING  | __main__:_run_test:92 -   ❌ Twitter: не удалось
+2026-06-03 11:17:38.664 | INFO     | __main__:_run_test:66 - [тест] ЛондонАНГЛ → Snapchat (snapchat.com)
+2026-06-03 11:17:38.665 | INFO     | parser:fetch_followers:154 - [ЛондонАНГЛ] Нет парсера: snapchat.com
+2026-06-03 11:17:38.665 | WARNING  | __main__:_run_test:92 -   ❌ Snapchat: не удалось
+2026-06-03 11:17:38.804 | INFO     | sheets:_get_service:42 - Google Sheets API: подключён
+2026-06-03 11:17:41.105 | INFO     | sheets:log_errors_batch:192 - Записано ошибок: 7
+2026-06-03 11:17:41.106 | INFO     | __main__:_run_test:108 - 
+Запись 7 результатов...
+2026-06-03 11:17:42.945 | INFO     | sheets:write_results:177 - Записано: 7 строк в «ДанныеПарсинга»
+2026-06-03 11:17:42.947 | INFO     | __main__:_run_test:111 - 
+==================================================
+2026-06-03 11:17:42.947 | INFO     | __main__:_run_test:112 - Тест завершён! Успешно: 7, Ошибок: 7
+2026-06-03 11:17:48.758 | WARNING  | parser:fetch_followers:150 - [Импровизация] native ok.ru: не удалось получить подписчиков
+2026-06-03 11:17:48.762 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:17:48.763 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: Роксана → OK: https://ok.ru/group/70000050203953
+2026-06-03 11:17:57.407 | WARNING  | parser:fetch_followers:150 - [Роксана] native ok.ru: не удалось получить подписчиков
+2026-06-03 11:17:57.407 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:17:57.408 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: Роксана → Дзен: https://dzen.ru/id/69ea50eaa2590f235c45e7a0
+2026-06-03 11:17:57.408 | WARNING  | parser:fetch_followers:150 - [Роксана] native dzen.ru: не удалось получить подписчиков
+2026-06-03 11:17:57.408 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:17:57.409 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: ГинекологСюсан → OK: https://ok.ru/group/70000046771122
+2026-06-03 11:18:07.417 | WARNING  | parser:fetch_followers:150 - [ГинекологСюсан] native ok.ru: не удалось получить подписчиков
+2026-06-03 11:18:07.417 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:18:07.420 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: ВилстримРу → VK: https://vk.com/club238622229
+2026-06-03 11:18:07.560 | INFO     | parser:fetch_followers:146 - [ВилстримРу] vk.com: 2 подписчиков
+2026-06-03 11:18:07.560 | SUCCESS  | __main__:_run_full:165 -     ✅ Ретрай успешен: 2
+2026-06-03 11:18:07.560 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: ВилстримРу → OK: https://ok.ru/group/70000052179882
+2026-06-03 11:18:18.650 | WARNING  | parser:fetch_followers:150 - [ВилстримРу] native ok.ru: не удалось получить подписчиков
+2026-06-03 11:18:18.651 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:18:18.653 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: ВилстримАзер → OK: https://ok.ru/group/70000052179882
+2026-06-03 11:18:40.398 | WARNING  | native:ok_subscribers:331 - [ВилстримАзер] OK Playwright error: Page.goto: Timeout 20000ms exceeded.
+Call log:
+  - navigating to "https://ok.ru/group/70000052179882", waiting until "domcontentloaded"
+
+2026-06-03 11:18:40.399 | WARNING  | parser:fetch_followers:150 - [ВилстримАзер] native ok.ru: не удалось получить подписчиков
+2026-06-03 11:18:40.399 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:18:40.401 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: АйфоныАйфоника → Facebook: https://www.facebook.com/profile.php?id=61589918240616
+2026-06-03 11:18:40.401 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:18:40.402 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: АйфоныАйфоника → VK: https://vk.com/club238621466
+2026-06-03 11:18:40.540 | INFO     | parser:fetch_followers:146 - [АйфоныАйфоника] vk.com: 166 подписчиков
+2026-06-03 11:18:40.541 | SUCCESS  | __main__:_run_full:165 -     ✅ Ретрай успешен: 166
+2026-06-03 11:18:40.541 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: АйфоныАйфоника → OK: https://ok.ru/group/70000051261745
+2026-06-03 11:18:49.785 | WARNING  | parser:fetch_followers:150 - [АйфоныАйфоника] native ok.ru: не удалось получить подписчиков
+2026-06-03 11:18:49.788 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:18:49.789 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: ВсеСвоиПитер → Instagram: https://www.instagram.com/_vse_svoi_spb_
+2026-06-03 11:19:05.560 | DEBUG    | parser:_fetch_via_apify:199 - [ВсеСвоиПитер] apify/instagram-profile-scraper keys=['url', 'username', 'error', 'errorDescription']
+2026-06-03 11:19:05.561 | WARNING  | parser:_fetch_via_apify:200 - [ВсеСвоиПитер] Нет поля followersCount в ответе apify/instagram-profile-scraper
+2026-06-03 11:19:05.562 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:19:05.563 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: ВсеСвоиПитер → Facebook: https://www.facebook.com/profile.php?id=61589900476076
+2026-06-03 11:19:05.563 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:19:05.563 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: ВсеСвоиПитер → OK: https://ok.ru/group/70000051262513
+2026-06-03 11:19:16.025 | WARNING  | parser:fetch_followers:150 - [ВсеСвоиПитер] native ok.ru: не удалось получить подписчиков
+2026-06-03 11:19:16.027 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:19:16.027 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: ВсеСвоиКраснодар → Instagram: https://www.instagram.com/vse_svoi_krd
+2026-06-03 11:19:39.090 | DEBUG    | parser:_fetch_via_apify:199 - [ВсеСвоиКраснодар] apify/instagram-profile-scraper keys=['url', 'username', 'error', 'errorDescription']
+2026-06-03 11:19:39.090 | WARNING  | parser:_fetch_via_apify:200 - [ВсеСвоиКраснодар] Нет поля followersCount в ответе apify/instagram-profile-scraper
+2026-06-03 11:19:39.091 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:19:39.092 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: ВсеСвоиКраснодар → Facebook: https://www.facebook.com/profile.php?id=61590251910915
+2026-06-03 11:19:39.092 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:19:39.092 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: ВсеСвоиКраснодар → OK: https://ok.ru/group/70000051448625
+2026-06-03 11:19:55.983 | WARNING  | parser:fetch_followers:150 - [ВсеСвоиКраснодар] native ok.ru: не удалось получить подписчиков
+2026-06-03 11:19:55.984 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:19:55.985 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: SALANO → OK: https://ok.ru/group/70000048576561
+2026-06-03 11:20:06.492 | WARNING  | parser:fetch_followers:150 - [SALANO] native ok.ru: не удалось получить подписчиков
+2026-06-03 11:20:06.493 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:20:06.493 | INFO     | __main__:_run_full:159 -   🔄 Ретрай: SALANO → Дзен: https://dzen.ru/headlife_beauty
+2026-06-03 11:20:06.494 | WARNING  | parser:fetch_followers:150 - [SALANO] native dzen.ru: не удалось получить подписчиков
+2026-06-03 11:20:06.494 | WARNING  | __main__:_run_full:167 -     ❌ Ретрай не удался
+2026-06-03 11:20:06.495 | INFO     | __main__:_run_full:172 -   🔄 Ретрай: попыток 44, успешно 4
+2026-06-03 11:20:06.495 | SUCCESS  | __main__:_run_full:192 -   ✅ ВсеСвои → YouTube: 10100 подписчиков
+2026-06-03 11:20:06.496 | SUCCESS  | __main__:_run_full:192 -   ✅ ВсеСвои → TikTok: 17600 подписчиков
+2026-06-03 11:20:06.496 | SUCCESS  | __main__:_run_full:192 -   ✅ ВсеСвои → VK: 1 подписчиков
+2026-06-03 11:20:06.496 | SUCCESS  | __main__:_run_full:192 -   ✅ ВсеСвои → Rutube: 0 подписчиков
+2026-06-03 11:20:06.496 | SUCCESS  | __main__:_run_full:192 -   ✅ ВсеСвои → Дзен: 0 подписчиков
+2026-06-03 11:20:06.496 | SUCCESS  | __main__:_run_full:192 -   ✅ ВсеСвои → Pinterest: 16 подписчиков
+2026-06-03 11:20:06.497 | SUCCESS  | __main__:_run_full:192 -   ✅ ИПХ → YouTube: 56400 подписчиков
+2026-06-03 11:20:06.498 | SUCCESS  | __main__:_run_full:192 -   ✅ ИПХ → Facebook: 1300 подписчиков
+2026-06-03 11:20:06.498 | SUCCESS  | __main__:_run_full:192 -   ✅ ИПХ → TikTok: 48300 подписчиков
+2026-06-03 11:20:06.498 | SUCCESS  | __main__:_run_full:192 -   ✅ ИПХ → VK: 10780 подписчиков
+2026-06-03 11:20:06.499 | SUCCESS  | __main__:_run_full:192 -   ✅ ИПХ → Rutube: 1 подписчиков
+2026-06-03 11:20:06.499 | SUCCESS  | __main__:_run_full:192 -   ✅ ИПХ → Дзен: 0 подписчиков
+2026-06-03 11:20:06.499 | SUCCESS  | __main__:_run_full:192 -   ✅ ИПХ → Pinterest: 152 подписчиков
+2026-06-03 11:20:06.499 | SUCCESS  | __main__:_run_full:192 -   ✅ Номос → Instagram: 214272 подписчиков
+2026-06-03 11:20:06.500 | SUCCESS  | __main__:_run_full:192 -   ✅ Номос → YouTube: 68800 подписчиков
+2026-06-03 11:20:06.500 | SUCCESS  | __main__:_run_full:192 -   ✅ Номос → Facebook: 5 подписчиков
+2026-06-03 11:20:06.500 | SUCCESS  | __main__:_run_full:192 -   ✅ Номос → TikTok: 153900 подписчиков
+2026-06-03 11:20:06.501 | SUCCESS  | __main__:_run_full:192 -   ✅ Номос → VK: 22019 подписчиков
+2026-06-03 11:20:06.501 | SUCCESS  | __main__:_run_full:192 -   ✅ Номос → Rutube: 1 подписчиков
+2026-06-03 11:20:06.502 | SUCCESS  | __main__:_run_full:192 -   ✅ Номос → Дзен: 0 подписчиков
+2026-06-03 11:20:06.502 | SUCCESS  | __main__:_run_full:192 -   ✅ Номос → Pinterest: 880 подписчиков
+2026-06-03 11:20:06.502 | SUCCESS  | __main__:_run_full:192 -   ✅ ДокторВолос → YouTube: 3720 подписчиков
+2026-06-03 11:20:06.502 | SUCCESS  | __main__:_run_full:192 -   ✅ ДокторВолос → TikTok: 12000 подписчиков
+2026-06-03 11:20:06.502 | SUCCESS  | __main__:_run_full:192 -   ✅ ДокторВолос → VK: 4 подписчиков
+2026-06-03 11:20:06.503 | SUCCESS  | __main__:_run_full:192 -   ✅ ДокторВолос → Rutube: 3 подписчиков
+2026-06-03 11:20:06.503 | SUCCESS  | __main__:_run_full:192 -   ✅ ДокторВолос → Дзен: 1 подписчиков
+2026-06-03 11:20:06.503 | SUCCESS  | __main__:_run_full:192 -   ✅ ДокторВолос → Pinterest: 0 подписчиков
+2026-06-03 11:20:06.504 | SUCCESS  | __main__:_run_full:192 -   ✅ Кристина → Instagram: 148228 подписчиков
+2026-06-03 11:20:06.505 | SUCCESS  | __main__:_run_full:192 -   ✅ Кристина → YouTube: 41400 подписчиков
+2026-06-03 11:20:06.505 | SUCCESS  | __main__:_run_full:192 -   ✅ Кристина → Facebook: 64000 подписчиков
+2026-06-03 11:20:06.505 | SUCCESS  | __main__:_run_full:192 -   ✅ Кристина → TikTok: 60800 подписчиков
+2026-06-03 11:20:06.505 | SUCCESS  | __main__:_run_full:192 -   ✅ Кристина → VK: 16291 подписчиков
+2026-06-03 11:20:06.505 | SUCCESS  | __main__:_run_full:192 -   ✅ Кристина → OK: 15 подписчиков
+2026-06-03 11:20:06.505 | SUCCESS  | __main__:_run_full:192 -   ✅ Кристина → Дзен: 0 подписчиков
+2026-06-03 11:20:06.506 | SUCCESS  | __main__:_run_full:192 -   ✅ Кристина → Pinterest: 0 подписчиков
+2026-06-03 11:20:06.506 | SUCCESS  | __main__:_run_full:192 -   ✅ ДенисСамара → Instagram: 45984 подписчиков
+2026-06-03 11:20:06.506 | SUCCESS  | __main__:_run_full:192 -   ✅ ДенисСамара → Instagram: 45734 подписчиков
+2026-06-03 11:20:06.506 | SUCCESS  | __main__:_run_full:192 -   ✅ ДенисСамара → YouTube: 53000 подписчиков
+2026-06-03 11:20:06.506 | SUCCESS  | __main__:_run_full:192 -   ✅ ДенисСамара → Facebook: 3 подписчиков
+2026-06-03 11:20:06.508 | SUCCESS  | __main__:_run_full:192 -   ✅ ДенисСамара → TikTok: 22900 подписчиков
+2026-06-03 11:20:06.509 | SUCCESS  | __main__:_run_full:192 -   ✅ ДенисСамара → VK: 3833 подписчиков
+2026-06-03 11:20:06.509 | SUCCESS  | __main__:_run_full:192 -   ✅ ДенисСамара → Rutube: 3 подписчиков
+2026-06-03 11:20:06.509 | SUCCESS  | __main__:_run_full:192 -   ✅ ЛондонРУ → Instagram: 91 подписчиков
+2026-06-03 11:20:06.509 | SUCCESS  | __main__:_run_full:192 -   ✅ ЛондонРУ → YouTube: 36 подписчиков
+2026-06-03 11:20:06.509 | SUCCESS  | __main__:_run_full:192 -   ✅ ЛондонРУ → TikTok: 28 подписчиков
+2026-06-03 11:20:06.510 | SUCCESS  | __main__:_run_full:192 -   ✅ ЛондонРУ → Rutube: 0 подписчиков
+2026-06-03 11:20:06.510 | SUCCESS  | __main__:_run_full:192 -   ✅ ЛондонРУ → VK: 3 подписчиков
+2026-06-03 11:20:06.510 | SUCCESS  | __main__:_run_full:192 -   ✅ ЛондонАНГЛ → Instagram: 2219 подписчиков
+2026-06-03 11:20:06.510 | SUCCESS  | __main__:_run_full:192 -   ✅ ЛондонАНГЛ → YouTube: 67 подписчиков
+2026-06-03 11:20:06.510 | SUCCESS  | __main__:_run_full:192 -   ✅ Эвелина → Instagram: 1345 подписчиков
+2026-06-03 11:20:06.510 | SUCCESS  | __main__:_run_full:192 -   ✅ Эвелина → YouTube: 2300 подписчиков
+2026-06-03 11:20:06.511 | SUCCESS  | __main__:_run_full:192 -   ✅ Эвелина → Facebook: 1 подписчиков
+2026-06-03 11:20:06.511 | SUCCESS  | __main__:_run_full:192 -   ✅ Эвелина → TikTok: 13 подписчиков
+2026-06-03 11:20:06.511 | SUCCESS  | __main__:_run_full:192 -   ✅ Эвелина → Rutube: 48 подписчиков
+2026-06-03 11:20:06.511 | SUCCESS  | __main__:_run_full:192 -   ✅ Эвелина → Pinterest: 1 подписчиков
+2026-06-03 11:20:06.511 | SUCCESS  | __main__:_run_full:192 -   ✅ Ангелина → Instagram: 353 подписчиков
+2026-06-03 11:20:06.512 | SUCCESS  | __main__:_run_full:192 -   ✅ Ангелина → YouTube: 310 подписчиков
+2026-06-03 11:20:06.512 | SUCCESS  | __main__:_run_full:192 -   ✅ Ангелина → TikTok: 428 подписчиков
+2026-06-03 11:20:06.513 | SUCCESS  | __main__:_run_full:192 -   ✅ Ангелина → VK: 5 подписчиков
+2026-06-03 11:20:06.513 | SUCCESS  | __main__:_run_full:192 -   ✅ Ангелина → Rutube: 0 подписчиков
+2026-06-03 11:20:06.513 | SUCCESS  | __main__:_run_full:192 -   ✅ Ангелина → Дзен: 0 подписчиков
+2026-06-03 11:20:06.514 | SUCCESS  | __main__:_run_full:192 -   ✅ Ангелина → Pinterest: 0 подписчиков
+2026-06-03 11:20:06.514 | SUCCESS  | __main__:_run_full:192 -   ✅ Медтайм → Instagram: 5461 подписчиков
+2026-06-03 11:20:06.514 | SUCCESS  | __main__:_run_full:192 -   ✅ Медтайм → YouTube: 28 подписчиков
+2026-06-03 11:20:06.514 | SUCCESS  | __main__:_run_full:192 -   ✅ Медтайм → TikTok: 3802 подписчиков
+2026-06-03 11:20:06.514 | SUCCESS  | __main__:_run_full:192 -   ✅ Медтайм → VK: 572 подписчиков
+2026-06-03 11:20:06.514 | SUCCESS  | __main__:_run_full:192 -   ✅ Медтайм → Rutube: 2 подписчиков
+2026-06-03 11:20:06.514 | SUCCESS  | __main__:_run_full:192 -   ✅ Медтайм → Дзен: 0 подписчиков
+2026-06-03 11:20:06.514 | SUCCESS  | __main__:_run_full:192 -   ✅ Медтайм → Pinterest: 2 подписчиков
+2026-06-03 11:20:06.515 | SUCCESS  | __main__:_run_full:192 -   ✅ Restik → Instagram: 4789 подписчиков
+2026-06-03 11:20:06.515 | SUCCESS  | __main__:_run_full:192 -   ✅ Restik → YouTube: 120 подписчиков
+2026-06-03 11:20:06.515 | SUCCESS  | __main__:_run_full:192 -   ✅ Restik → Facebook: 10 подписчиков
+2026-06-03 11:20:06.515 | SUCCESS  | __main__:_run_full:192 -   ✅ Restik → TikTok: 1 подписчиков
+2026-06-03 11:20:06.516 | SUCCESS  | __main__:_run_full:192 -   ✅ Restik → VK: 2 подписчиков
+2026-06-03 11:20:06.516 | SUCCESS  | __main__:_run_full:192 -   ✅ Restik → Дзен: 1 подписчиков
+2026-06-03 11:20:06.517 | SUCCESS  | __main__:_run_full:192 -   ✅ Restik → Pinterest: 3 подписчиков
+2026-06-03 11:20:06.517 | SUCCESS  | __main__:_run_full:192 -   ✅ Импровизация → Instagram: 3583 подписчиков
+2026-06-03 11:20:06.517 | SUCCESS  | __main__:_run_full:192 -   ✅ Импровизация → YouTube: 69 подписчиков
+2026-06-03 11:20:06.518 | SUCCESS  | __main__:_run_full:192 -   ✅ Импровизация → Facebook: 24 подписчиков
+2026-06-03 11:20:06.518 | SUCCESS  | __main__:_run_full:192 -   ✅ Импровизация → TikTok: 315 подписчиков
+2026-06-03 11:20:06.518 | SUCCESS  | __main__:_run_full:192 -   ✅ Импровизация → VK: 8489 подписчиков
+2026-06-03 11:20:06.519 | SUCCESS  | __main__:_run_full:192 -   ✅ Импровизация → Rutube: 0 подписчиков
+2026-06-03 11:20:06.519 | SUCCESS  | __main__:_run_full:192 -   ✅ Импровизация → Дзен: 0 подписчиков
+2026-06-03 11:20:06.520 | SUCCESS  | __main__:_run_full:192 -   ✅ Импровизация → Pinterest: 0 подписчиков
+2026-06-03 11:20:06.520 | SUCCESS  | __main__:_run_full:192 -   ✅ Роксана → Instagram: 29385 подписчиков
+2026-06-03 11:20:06.521 | SUCCESS  | __main__:_run_full:192 -   ✅ Роксана → YouTube: 595 подписчиков
+2026-06-03 11:20:06.521 | SUCCESS  | __main__:_run_full:192 -   ✅ Роксана → Facebook: 3 подписчиков
+2026-06-03 11:20:06.521 | SUCCESS  | __main__:_run_full:192 -   ✅ Роксана → TikTok: 13 подписчиков
+2026-06-03 11:20:06.521 | SUCCESS  | __main__:_run_full:192 -   ✅ Роксана → VK: 2 подписчиков
+2026-06-03 11:20:06.521 | SUCCESS  | __main__:_run_full:192 -   ✅ Роксана → Rutube: 0 подписчиков
+2026-06-03 11:20:06.521 | SUCCESS  | __main__:_run_full:192 -   ✅ Роксана → Pinterest: 0 подписчиков
+2026-06-03 11:20:06.521 | SUCCESS  | __main__:_run_full:192 -   ✅ ГинекологСюсан → Instagram: 18454 подписчиков
+2026-06-03 11:20:06.522 | SUCCESS  | __main__:_run_full:192 -   ✅ ГинекологСюсан → YouTube: 248 подписчиков
+2026-06-03 11:20:06.522 | SUCCESS  | __main__:_run_full:192 -   ✅ ГинекологСюсан → Facebook: 3500 подписчиков
+2026-06-03 11:20:06.522 | SUCCESS  | __main__:_run_full:192 -   ✅ ГинекологСюсан → TikTok: 7912 подписчиков
+2026-06-03 11:20:06.522 | SUCCESS  | __main__:_run_full:192 -   ✅ ГинекологСюсан → VK: 6 подписчиков
+2026-06-03 11:20:06.522 | SUCCESS  | __main__:_run_full:192 -   ✅ ГинекологСюсан → Rutube: 0 подписчиков
+2026-06-03 11:20:06.522 | SUCCESS  | __main__:_run_full:192 -   ✅ ГинекологСюсан → Дзен: 0 подписчиков
+2026-06-03 11:20:06.522 | SUCCESS  | __main__:_run_full:192 -   ✅ ГинекологСюсан → Pinterest: 2 подписчиков
+2026-06-03 11:20:06.523 | SUCCESS  | __main__:_run_full:192 -   ✅ ВилстримРу → Instagram: 2 подписчиков
+2026-06-03 11:20:06.523 | SUCCESS  | __main__:_run_full:192 -   ✅ ВилстримРу → YouTube: 10 подписчиков
+2026-06-03 11:20:06.523 | SUCCESS  | __main__:_run_full:192 -   ✅ ВилстримРу → Facebook: 2 подписчиков
+2026-06-03 11:20:06.523 | SUCCESS  | __main__:_run_full:192 -   ✅ ВилстримРу → TikTok: 3 подписчиков
+2026-06-03 11:20:06.523 | SUCCESS  | __main__:_run_full:192 -   ✅ ВилстримРу → VK: 2 подписчиков
+2026-06-03 11:20:06.523 | SUCCESS  | __main__:_run_full:192 -   ✅ ВилстримРу → Rutube: 0 подписчиков
+2026-06-03 11:20:06.524 | SUCCESS  | __main__:_run_full:192 -   ✅ ВилстримРу → Дзен: 7181 подписчиков
+2026-06-03 11:20:06.524 | SUCCESS  | __main__:_run_full:192 -   ✅ ВилстримРу → Pinterest: 0 подписчиков
+2026-06-03 11:20:06.525 | SUCCESS  | __main__:_run_full:192 -   ✅ ВилстримАзер → Instagram: 4 подписчиков
+2026-06-03 11:20:06.525 | SUCCESS  | __main__:_run_full:192 -   ✅ ВилстримАзер → YouTube: 1 подписчиков
+2026-06-03 11:20:06.525 | SUCCESS  | __main__:_run_full:192 -   ✅ ВилстримАзер → Facebook: 0 подписчиков
+2026-06-03 11:20:06.525 | SUCCESS  | __main__:_run_full:192 -   ✅ ВилстримАзер → TikTok: 5 подписчиков
+2026-06-03 11:20:06.525 | SUCCESS  | __main__:_run_full:192 -   ✅ ВилстримАзер → VK: 2 подписчиков
+2026-06-03 11:20:06.525 | SUCCESS  | __main__:_run_full:192 -   ✅ ВилстримАзер → Rutube: 0 подписчиков
+2026-06-03 11:20:06.525 | SUCCESS  | __main__:_run_full:192 -   ✅ ВилстримАзер → Pinterest: 0 подписчиков
+2026-06-03 11:20:06.525 | SUCCESS  | __main__:_run_full:192 -   ✅ ХадашПаллиативная → Pinterest: 0 подписчиков
+2026-06-03 11:20:06.526 | SUCCESS  | __main__:_run_full:192 -   ✅ АйфоныАйфоника → Instagram: 3560 подписчиков
+2026-06-03 11:20:06.526 | SUCCESS  | __main__:_run_full:192 -   ✅ АйфоныАйфоника → YouTube: 198 подписчиков
+2026-06-03 11:20:06.526 | SUCCESS  | __main__:_run_full:192 -   ✅ АйфоныАйфоника → TikTok: 834 подписчиков
+2026-06-03 11:20:06.526 | SUCCESS  | __main__:_run_full:192 -   ✅ АйфоныАйфоника → VK: 166 подписчиков
+2026-06-03 11:20:06.526 | SUCCESS  | __main__:_run_full:192 -   ✅ АйфоныАйфоника → Rutube: 0 подписчиков
+2026-06-03 11:20:06.526 | SUCCESS  | __main__:_run_full:192 -   ✅ АйфоныАйфоника → Дзен: 0 подписчиков
+2026-06-03 11:20:06.527 | SUCCESS  | __main__:_run_full:192 -   ✅ АйфоныАйфоника → Pinterest: 0 подписчиков
+2026-06-03 11:20:06.527 | SUCCESS  | __main__:_run_full:192 -   ✅ ПолитикВасилийРыбаков → Pinterest: 0 подписчиков
+2026-06-03 11:20:06.527 | SUCCESS  | __main__:_run_full:192 -   ✅ ВсеСвоиПитер → YouTube: 28 подписчиков
+2026-06-03 11:20:06.527 | SUCCESS  | __main__:_run_full:192 -   ✅ ВсеСвоиПитер → TikTok: 63 подписчиков
+2026-06-03 11:20:06.527 | SUCCESS  | __main__:_run_full:192 -   ✅ ВсеСвоиПитер → VK: 2 подписчиков
+2026-06-03 11:20:06.528 | SUCCESS  | __main__:_run_full:192 -   ✅ ВсеСвоиПитер → Rutube: 0 подписчиков
+2026-06-03 11:20:06.528 | SUCCESS  | __main__:_run_full:192 -   ✅ ВсеСвоиПитер → Дзен: 0 подписчиков
+2026-06-03 11:20:06.528 | SUCCESS  | __main__:_run_full:192 -   ✅ ВсеСвоиПитер → Pinterest: 0 подписчиков
+2026-06-03 11:20:06.528 | SUCCESS  | __main__:_run_full:192 -   ✅ ВсеСвоиКраснодар → YouTube: 18 подписчиков
+2026-06-03 11:20:06.528 | SUCCESS  | __main__:_run_full:192 -   ✅ ВсеСвоиКраснодар → TikTok: 19 подписчиков
+2026-06-03 11:20:06.529 | SUCCESS  | __main__:_run_full:192 -   ✅ ВсеСвоиКраснодар → VK: 2 подписчиков
+2026-06-03 11:20:06.529 | SUCCESS  | __main__:_run_full:192 -   ✅ ВсеСвоиКраснодар → Rutube: 0 подписчиков
+2026-06-03 11:20:06.529 | SUCCESS  | __main__:_run_full:192 -   ✅ ВсеСвоиКраснодар → Дзен: 0 подписчиков
+2026-06-03 11:20:06.529 | SUCCESS  | __main__:_run_full:192 -   ✅ ВсеСвоиКраснодар → Pinterest: 0 подписчиков
+2026-06-03 11:20:06.530 | SUCCESS  | __main__:_run_full:192 -   ✅ AI Factroy → Instagram: 3 подписчиков
+2026-06-03 11:20:06.530 | SUCCESS  | __main__:_run_full:192 -   ✅ AI Factroy → YouTube: 385 подписчиков
+2026-06-03 11:20:06.530 | SUCCESS  | __main__:_run_full:192 -   ✅ AI Factroy → Instagram: 78 подписчиков
+2026-06-03 11:20:06.530 | SUCCESS  | __main__:_run_full:192 -   ✅ AI Factroy → TikTok: 993 подписчиков
+2026-06-03 11:20:06.530 | SUCCESS  | __main__:_run_full:192 -   ✅ SALANO → Instagram: 1345 подписчиков
+2026-06-03 11:20:06.530 | SUCCESS  | __main__:_run_full:192 -   ✅ SALANO → YouTube: 2300 подписчиков
+2026-06-03 11:20:06.530 | SUCCESS  | __main__:_run_full:192 -   ✅ SALANO → Facebook: 1 подписчиков
+2026-06-03 11:20:06.531 | SUCCESS  | __main__:_run_full:192 -   ✅ SALANO → TikTok: 13 подписчиков
+2026-06-03 11:20:06.531 | SUCCESS  | __main__:_run_full:192 -   ✅ SALANO → VK: 3449 подписчиков
+2026-06-03 11:20:06.531 | SUCCESS  | __main__:_run_full:192 -   ✅ SALANO → Rutube: 48 подписчиков
+2026-06-03 11:20:06.531 | SUCCESS  | __main__:_run_full:192 -   ✅ SALANO → Pinterest: 1 подписчиков
+2026-06-03 11:20:06.713 | INFO     | sheets:_get_service:42 - Google Sheets API: подключён
+2026-06-03 11:20:08.980 | INFO     | sheets:log_errors_batch:192 - Записано ошибок: 68
+2026-06-03 11:20:10.741 | INFO     | sheets:write_results:177 - Записано: 146 строк в «ДанныеПарсинга»
+2026-06-03 11:20:10.742 | INFO     | __main__:_run_full:230 - 
+==================================================
+2026-06-03 11:20:10.743 | INFO     | __main__:_run_full:231 - Готово! Успешно: 146, Ошибок: 68

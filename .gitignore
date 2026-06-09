@@ -1,0 +1,28 @@
+
+*~
+*$py.class
+build/
+dist/
+.DS_Store
+*.egg-info/
+.env
+# .env — секреты (токены, ключи)
+fb_cookies.json
+.git/
+# Git
+# IDE
+.idea/
+logs/*.log
+# OS
+__pycache__/
+*.py[cod]
+# Python
+service-account.json
+*.so
+*.swo
+*.swp
+Thumbs.db
+.venv/
+venv/
+.vscode/
+# Логи
